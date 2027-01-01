@@ -1,0 +1,1380 @@
+{
+ "equipos": [
+  {
+   "id": "ind",
+   "nombre": "Independiente",
+   "escudo": {
+    "forma": "escudo",
+    "sigla": "IND"
+   },
+   "rating": 75,
+   "camiseta": {
+    "principal": "#d71920",
+    "detalle": "#ffffff",
+    "short": "#14213d"
+   },
+   "arquero": {
+    "principal": "#ff4fa3",
+    "detalle": "#111111",
+    "short": "#222222"
+   },
+   "jugadores": [
+    {
+     "id": "ind1",
+     "nombre": "N. Luna",
+     "dorsal": 1,
+     "posicion": "portero",
+     "stats": {
+      "vel": 74,
+      "pase": 79,
+      "tiro": 73,
+      "defensa": 76,
+      "arquero": 80
+     }
+    },
+    {
+     "id": "ind2",
+     "nombre": "M. Ledesma",
+     "dorsal": 2,
+     "posicion": "cierre",
+     "stats": {
+      "vel": 72,
+      "pase": 71,
+      "tiro": 78,
+      "defensa": 75,
+      "arquero": 20
+     }
+    },
+    {
+     "id": "ind3",
+     "nombre": "L. Rojas",
+     "dorsal": 3,
+     "posicion": "ala",
+     "stats": {
+      "vel": 74,
+      "pase": 78,
+      "tiro": 79,
+      "defensa": 79,
+      "arquero": 20
+     }
+    },
+    {
+     "id": "ind4",
+     "nombre": "J. Acosta",
+     "dorsal": 4,
+     "posicion": "ala",
+     "stats": {
+      "vel": 73,
+      "pase": 74,
+      "tiro": 73,
+      "defensa": 79,
+      "arquero": 20
+     }
+    },
+    {
+     "id": "ind5",
+     "nombre": "S. Acosta",
+     "dorsal": 5,
+     "posicion": "pivot",
+     "stats": {
+      "vel": 72,
+      "pase": 73,
+      "tiro": 71,
+      "defensa": 75,
+      "arquero": 20
+     }
+    }
+   ]
+  },
+  {
+   "id": "bar",
+   "nombre": "Barracas Central",
+   "escudo": {
+    "forma": "escudo",
+    "sigla": "BAR"
+   },
+   "rating": 73,
+   "camiseta": {
+    "principal": "#e30613",
+    "detalle": "#f5f5f5",
+    "short": "#14213d"
+   },
+   "arquero": {
+    "principal": "#ff4fa3",
+    "detalle": "#111111",
+    "short": "#222222"
+   },
+   "jugadores": [
+    {
+     "id": "bar1",
+     "nombre": "J. Vera",
+     "dorsal": 1,
+     "posicion": "portero",
+     "stats": {
+      "vel": 73,
+      "pase": 76,
+      "tiro": 75,
+      "defensa": 75,
+      "arquero": 78
+     }
+    },
+    {
+     "id": "bar2",
+     "nombre": "C. Luna",
+     "dorsal": 2,
+     "posicion": "cierre",
+     "stats": {
+      "vel": 71,
+      "pase": 74,
+      "tiro": 70,
+      "defensa": 69,
+      "arquero": 20
+     }
+    },
+    {
+     "id": "bar3",
+     "nombre": "J. Prieto",
+     "dorsal": 3,
+     "posicion": "ala",
+     "stats": {
+      "vel": 72,
+      "pase": 73,
+      "tiro": 75,
+      "defensa": 73,
+      "arquero": 20
+     }
+    },
+    {
+     "id": "bar4",
+     "nombre": "N. Ledesma",
+     "dorsal": 4,
+     "posicion": "ala",
+     "stats": {
+      "vel": 75,
+      "pase": 74,
+      "tiro": 77,
+      "defensa": 75,
+      "arquero": 20
+     }
+    },
+    {
+     "id": "bar5",
+     "nombre": "R. Paz",
+     "dorsal": 5,
+     "posicion": "pivot",
+     "stats": {
+      "vel": 74,
+      "pase": 69,
+      "tiro": 73,
+      "defensa": 71,
+      "arquero": 20
+     }
+    }
+   ]
+  },
+  {
+   "id": "boc",
+   "nombre": "Boca Juniors",
+   "escudo": {
+    "forma": "escudo",
+    "sigla": "BOC"
+   },
+   "rating": 71,
+   "camiseta": {
+    "principal": "#0a3a82",
+    "detalle": "#fcb514",
+    "short": "#14213d"
+   },
+   "arquero": {
+    "principal": "#ff4fa3",
+    "detalle": "#111111",
+    "short": "#222222"
+   },
+   "jugadores": [
+    {
+     "id": "boc1",
+     "nombre": "F. Duarte",
+     "dorsal": 1,
+     "posicion": "portero",
+     "stats": {
+      "vel": 75,
+      "pase": 68,
+      "tiro": 70,
+      "defensa": 71,
+      "arquero": 76
+     }
+    },
+    {
+     "id": "boc2",
+     "nombre": "G. Cabrera",
+     "dorsal": 2,
+     "posicion": "cierre",
+     "stats": {
+      "vel": 68,
+      "pase": 74,
+      "tiro": 74,
+      "defensa": 68,
+      "arquero": 20
+     }
+    },
+    {
+     "id": "boc3",
+     "nombre": "J. Sosa",
+     "dorsal": 3,
+     "posicion": "ala",
+     "stats": {
+      "vel": 73,
+      "pase": 69,
+      "tiro": 67,
+      "defensa": 71,
+      "arquero": 20
+     }
+    },
+    {
+     "id": "boc4",
+     "nombre": "R. Paz",
+     "dorsal": 4,
+     "posicion": "ala",
+     "stats": {
+      "vel": 68,
+      "pase": 67,
+      "tiro": 67,
+      "defensa": 73,
+      "arquero": 20
+     }
+    },
+    {
+     "id": "boc5",
+     "nombre": "A. Ojeda",
+     "dorsal": 5,
+     "posicion": "pivot",
+     "stats": {
+      "vel": 75,
+      "pase": 71,
+      "tiro": 75,
+      "defensa": 70,
+      "arquero": 20
+     }
+    }
+   ]
+  },
+  {
+   "id": "ams",
+   "nombre": "América del Sud",
+   "escudo": {
+    "forma": "escudo",
+    "sigla": "AMS"
+   },
+   "rating": 69,
+   "camiseta": {
+    "principal": "#1e7b3c",
+    "detalle": "#ffffff",
+    "short": "#14213d"
+   },
+   "arquero": {
+    "principal": "#ff4fa3",
+    "detalle": "#111111",
+    "short": "#222222"
+   },
+   "jugadores": [
+    {
+     "id": "ams1",
+     "nombre": "A. Ibarra",
+     "dorsal": 1,
+     "posicion": "portero",
+     "stats": {
+      "vel": 65,
+      "pase": 66,
+      "tiro": 66,
+      "defensa": 73,
+      "arquero": 74
+     }
+    },
+    {
+     "id": "ams2",
+     "nombre": "R. Benítez",
+     "dorsal": 2,
+     "posicion": "cierre",
+     "stats": {
+      "vel": 71,
+      "pase": 69,
+      "tiro": 69,
+      "defensa": 67,
+      "arquero": 20
+     }
+    },
+    {
+     "id": "ams3",
+     "nombre": "T. Rojas",
+     "dorsal": 3,
+     "posicion": "ala",
+     "stats": {
+      "vel": 70,
+      "pase": 70,
+      "tiro": 70,
+      "defensa": 67,
+      "arquero": 20
+     }
+    },
+    {
+     "id": "ams4",
+     "nombre": "P. Ríos",
+     "dorsal": 4,
+     "posicion": "ala",
+     "stats": {
+      "vel": 71,
+      "pase": 72,
+      "tiro": 73,
+      "defensa": 71,
+      "arquero": 20
+     }
+    },
+    {
+     "id": "ams5",
+     "nombre": "P. Ledesma",
+     "dorsal": 5,
+     "posicion": "pivot",
+     "stats": {
+      "vel": 66,
+      "pase": 73,
+      "tiro": 69,
+      "defensa": 71,
+      "arquero": 20
+     }
+    }
+   ]
+  },
+  {
+   "id": "fdo",
+   "nombre": "Franja de Oro",
+   "escudo": {
+    "forma": "escudo",
+    "sigla": "FDO"
+   },
+   "rating": 68,
+   "camiseta": {
+    "principal": "#111111",
+    "detalle": "#f2c200",
+    "short": "#14213d"
+   },
+   "arquero": {
+    "principal": "#ff4fa3",
+    "detalle": "#111111",
+    "short": "#222222"
+   },
+   "jugadores": [
+    {
+     "id": "fdo1",
+     "nombre": "F. Ríos",
+     "dorsal": 1,
+     "posicion": "portero",
+     "stats": {
+      "vel": 68,
+      "pase": 70,
+      "tiro": 68,
+      "defensa": 72,
+      "arquero": 73
+     }
+    },
+    {
+     "id": "fdo2",
+     "nombre": "A. Rojas",
+     "dorsal": 2,
+     "posicion": "cierre",
+     "stats": {
+      "vel": 69,
+      "pase": 64,
+      "tiro": 70,
+      "defensa": 69,
+      "arquero": 20
+     }
+    },
+    {
+     "id": "fdo3",
+     "nombre": "G. Quiroga",
+     "dorsal": 3,
+     "posicion": "ala",
+     "stats": {
+      "vel": 66,
+      "pase": 64,
+      "tiro": 69,
+      "defensa": 71,
+      "arquero": 20
+     }
+    },
+    {
+     "id": "fdo4",
+     "nombre": "P. Acosta",
+     "dorsal": 4,
+     "posicion": "ala",
+     "stats": {
+      "vel": 68,
+      "pase": 71,
+      "tiro": 64,
+      "defensa": 64,
+      "arquero": 20
+     }
+    },
+    {
+     "id": "fdo5",
+     "nombre": "N. Paz",
+     "dorsal": 5,
+     "posicion": "pivot",
+     "stats": {
+      "vel": 69,
+      "pase": 68,
+      "tiro": 71,
+      "defensa": 68,
+      "arquero": 20
+     }
+    }
+   ]
+  },
+  {
+   "id": "vel",
+   "nombre": "Vélez Sarsfield",
+   "escudo": {
+    "forma": "escudo",
+    "sigla": "VEL"
+   },
+   "rating": 66,
+   "camiseta": {
+    "principal": "#ffffff",
+    "detalle": "#123c8c",
+    "short": "#14213d"
+   },
+   "arquero": {
+    "principal": "#ff4fa3",
+    "detalle": "#111111",
+    "short": "#222222"
+   },
+   "jugadores": [
+    {
+     "id": "vel1",
+     "nombre": "S. Quiroga",
+     "dorsal": 1,
+     "posicion": "portero",
+     "stats": {
+      "vel": 64,
+      "pase": 67,
+      "tiro": 64,
+      "defensa": 67,
+      "arquero": 71
+     }
+    },
+    {
+     "id": "vel2",
+     "nombre": "S. Acosta",
+     "dorsal": 2,
+     "posicion": "cierre",
+     "stats": {
+      "vel": 66,
+      "pase": 66,
+      "tiro": 68,
+      "defensa": 63,
+      "arquero": 20
+     }
+    },
+    {
+     "id": "vel3",
+     "nombre": "P. Medina",
+     "dorsal": 3,
+     "posicion": "ala",
+     "stats": {
+      "vel": 64,
+      "pase": 66,
+      "tiro": 70,
+      "defensa": 65,
+      "arquero": 20
+     }
+    },
+    {
+     "id": "vel4",
+     "nombre": "P. Duarte",
+     "dorsal": 4,
+     "posicion": "ala",
+     "stats": {
+      "vel": 65,
+      "pase": 67,
+      "tiro": 64,
+      "defensa": 68,
+      "arquero": 20
+     }
+    },
+    {
+     "id": "vel5",
+     "nombre": "L. Godoy",
+     "dorsal": 5,
+     "posicion": "pivot",
+     "stats": {
+      "vel": 63,
+      "pase": 67,
+      "tiro": 67,
+      "defensa": 65,
+      "arquero": 20
+     }
+    }
+   ]
+  },
+  {
+   "id": "met",
+   "nombre": "Metalúrgico",
+   "escudo": {
+    "forma": "escudo",
+    "sigla": "MET"
+   },
+   "rating": 64,
+   "camiseta": {
+    "principal": "#1b4fa0",
+    "detalle": "#ffffff",
+    "short": "#14213d"
+   },
+   "arquero": {
+    "principal": "#ff4fa3",
+    "detalle": "#111111",
+    "short": "#222222"
+   },
+   "jugadores": [
+    {
+     "id": "met1",
+     "nombre": "F. Ledesma",
+     "dorsal": 1,
+     "posicion": "portero",
+     "stats": {
+      "vel": 61,
+      "pase": 65,
+      "tiro": 63,
+      "defensa": 67,
+      "arquero": 69
+     }
+    },
+    {
+     "id": "met2",
+     "nombre": "G. Godoy",
+     "dorsal": 2,
+     "posicion": "cierre",
+     "stats": {
+      "vel": 61,
+      "pase": 60,
+      "tiro": 68,
+      "defensa": 63,
+      "arquero": 20
+     }
+    },
+    {
+     "id": "met3",
+     "nombre": "N. Ferreyra",
+     "dorsal": 3,
+     "posicion": "ala",
+     "stats": {
+      "vel": 64,
+      "pase": 65,
+      "tiro": 61,
+      "defensa": 65,
+      "arquero": 20
+     }
+    },
+    {
+     "id": "met4",
+     "nombre": "L. Quiroga",
+     "dorsal": 4,
+     "posicion": "ala",
+     "stats": {
+      "vel": 66,
+      "pase": 64,
+      "tiro": 68,
+      "defensa": 64,
+      "arquero": 20
+     }
+    },
+    {
+     "id": "met5",
+     "nombre": "A. Sosa",
+     "dorsal": 5,
+     "posicion": "pivot",
+     "stats": {
+      "vel": 66,
+      "pase": 64,
+      "tiro": 66,
+      "defensa": 66,
+      "arquero": 20
+     }
+    }
+   ]
+  },
+  {
+   "id": "pac",
+   "nombre": "Pacífico",
+   "escudo": {
+    "forma": "escudo",
+    "sigla": "PAC"
+   },
+   "rating": 62,
+   "camiseta": {
+    "principal": "#0b7fc4",
+    "detalle": "#ffffff",
+    "short": "#14213d"
+   },
+   "arquero": {
+    "principal": "#ff4fa3",
+    "detalle": "#111111",
+    "short": "#222222"
+   },
+   "jugadores": [
+    {
+     "id": "pac1",
+     "nombre": "T. Prieto",
+     "dorsal": 1,
+     "posicion": "portero",
+     "stats": {
+      "vel": 60,
+      "pase": 61,
+      "tiro": 58,
+      "defensa": 65,
+      "arquero": 67
+     }
+    },
+    {
+     "id": "pac2",
+     "nombre": "R. Vera",
+     "dorsal": 2,
+     "posicion": "cierre",
+     "stats": {
+      "vel": 64,
+      "pase": 66,
+      "tiro": 61,
+      "defensa": 58,
+      "arquero": 20
+     }
+    },
+    {
+     "id": "pac3",
+     "nombre": "D. Cabrera",
+     "dorsal": 3,
+     "posicion": "ala",
+     "stats": {
+      "vel": 66,
+      "pase": 62,
+      "tiro": 66,
+      "defensa": 63,
+      "arquero": 20
+     }
+    },
+    {
+     "id": "pac4",
+     "nombre": "A. Prieto",
+     "dorsal": 4,
+     "posicion": "ala",
+     "stats": {
+      "vel": 62,
+      "pase": 59,
+      "tiro": 61,
+      "defensa": 58,
+      "arquero": 20
+     }
+    },
+    {
+     "id": "pac5",
+     "nombre": "L. Duarte",
+     "dorsal": 5,
+     "posicion": "pivot",
+     "stats": {
+      "vel": 61,
+      "pase": 64,
+      "tiro": 58,
+      "defensa": 58,
+      "arquero": 20
+     }
+    }
+   ]
+  },
+  {
+   "id": "agr",
+   "nombre": "Agronomía Central",
+   "escudo": {
+    "forma": "escudo",
+    "sigla": "AGR"
+   },
+   "rating": 65,
+   "camiseta": {
+    "principal": "#1a8f3a",
+    "detalle": "#ffffff",
+    "short": "#14213d"
+   },
+   "arquero": {
+    "principal": "#ff4fa3",
+    "detalle": "#111111",
+    "short": "#222222"
+   },
+   "jugadores": [
+    {
+     "id": "agr1",
+     "nombre": "P. Acosta",
+     "dorsal": 1,
+     "posicion": "portero",
+     "stats": {
+      "vel": 63,
+      "pase": 69,
+      "tiro": 65,
+      "defensa": 64,
+      "arquero": 70
+     }
+    },
+    {
+     "id": "agr2",
+     "nombre": "N. Duarte",
+     "dorsal": 2,
+     "posicion": "cierre",
+     "stats": {
+      "vel": 69,
+      "pase": 69,
+      "tiro": 67,
+      "defensa": 61,
+      "arquero": 20
+     }
+    },
+    {
+     "id": "agr3",
+     "nombre": "L. Benítez",
+     "dorsal": 3,
+     "posicion": "ala",
+     "stats": {
+      "vel": 66,
+      "pase": 63,
+      "tiro": 65,
+      "defensa": 69,
+      "arquero": 20
+     }
+    },
+    {
+     "id": "agr4",
+     "nombre": "M. Duarte",
+     "dorsal": 4,
+     "posicion": "ala",
+     "stats": {
+      "vel": 66,
+      "pase": 64,
+      "tiro": 64,
+      "defensa": 62,
+      "arquero": 20
+     }
+    },
+    {
+     "id": "agr5",
+     "nombre": "T. Acosta",
+     "dorsal": 5,
+     "posicion": "pivot",
+     "stats": {
+      "vel": 63,
+      "pase": 64,
+      "tiro": 65,
+      "defensa": 63,
+      "arquero": 20
+     }
+    }
+   ]
+  },
+  {
+   "id": "may",
+   "nombre": "4 de Mayo",
+   "escudo": {
+    "forma": "escudo",
+    "sigla": "MAY"
+   },
+   "rating": 63,
+   "camiseta": {
+    "principal": "#5bbbea",
+    "detalle": "#ffffff",
+    "short": "#14213d"
+   },
+   "arquero": {
+    "principal": "#ff4fa3",
+    "detalle": "#111111",
+    "short": "#222222"
+   },
+   "jugadores": [
+    {
+     "id": "may1",
+     "nombre": "D. Medina",
+     "dorsal": 1,
+     "posicion": "portero",
+     "stats": {
+      "vel": 66,
+      "pase": 65,
+      "tiro": 59,
+      "defensa": 63,
+      "arquero": 68
+     }
+    },
+    {
+     "id": "may2",
+     "nombre": "L. Paz",
+     "dorsal": 2,
+     "posicion": "cierre",
+     "stats": {
+      "vel": 67,
+      "pase": 67,
+      "tiro": 65,
+      "defensa": 59,
+      "arquero": 20
+     }
+    },
+    {
+     "id": "may3",
+     "nombre": "B. Benítez",
+     "dorsal": 3,
+     "posicion": "ala",
+     "stats": {
+      "vel": 59,
+      "pase": 59,
+      "tiro": 61,
+      "defensa": 59,
+      "arquero": 20
+     }
+    },
+    {
+     "id": "may4",
+     "nombre": "M. Prieto",
+     "dorsal": 4,
+     "posicion": "ala",
+     "stats": {
+      "vel": 60,
+      "pase": 66,
+      "tiro": 59,
+      "defensa": 60,
+      "arquero": 20
+     }
+    },
+    {
+     "id": "may5",
+     "nombre": "B. Quiroga",
+     "dorsal": 5,
+     "posicion": "pivot",
+     "stats": {
+      "vel": 66,
+      "pase": 64,
+      "tiro": 61,
+      "defensa": 64,
+      "arquero": 20
+     }
+    }
+   ]
+  },
+  {
+   "id": "nch",
+   "nombre": "Nueva Chicago",
+   "escudo": {
+    "forma": "escudo",
+    "sigla": "NCH"
+   },
+   "rating": 61,
+   "camiseta": {
+    "principal": "#0f6b2f",
+    "detalle": "#111111",
+    "short": "#14213d"
+   },
+   "arquero": {
+    "principal": "#ff4fa3",
+    "detalle": "#111111",
+    "short": "#222222"
+   },
+   "jugadores": [
+    {
+     "id": "nch1",
+     "nombre": "F. Ibarra",
+     "dorsal": 1,
+     "posicion": "portero",
+     "stats": {
+      "vel": 63,
+      "pase": 63,
+      "tiro": 61,
+      "defensa": 62,
+      "arquero": 66
+     }
+    },
+    {
+     "id": "nch2",
+     "nombre": "M. Acosta",
+     "dorsal": 2,
+     "posicion": "cierre",
+     "stats": {
+      "vel": 62,
+      "pase": 63,
+      "tiro": 58,
+      "defensa": 59,
+      "arquero": 20
+     }
+    },
+    {
+     "id": "nch3",
+     "nombre": "G. Vera",
+     "dorsal": 3,
+     "posicion": "ala",
+     "stats": {
+      "vel": 63,
+      "pase": 58,
+      "tiro": 59,
+      "defensa": 57,
+      "arquero": 20
+     }
+    },
+    {
+     "id": "nch4",
+     "nombre": "A. Quiroga",
+     "dorsal": 4,
+     "posicion": "ala",
+     "stats": {
+      "vel": 65,
+      "pase": 63,
+      "tiro": 57,
+      "defensa": 63,
+      "arquero": 20
+     }
+    },
+    {
+     "id": "nch5",
+     "nombre": "L. Acosta",
+     "dorsal": 5,
+     "posicion": "pivot",
+     "stats": {
+      "vel": 64,
+      "pase": 62,
+      "tiro": 63,
+      "defensa": 63,
+      "arquero": 20
+     }
+    }
+   ]
+  },
+  {
+   "id": "boh",
+   "nombre": "Bohemios",
+   "escudo": {
+    "forma": "escudo",
+    "sigla": "BOH"
+   },
+   "rating": 59,
+   "camiseta": {
+    "principal": "#f4d000",
+    "detalle": "#111111",
+    "short": "#14213d"
+   },
+   "arquero": {
+    "principal": "#ff4fa3",
+    "detalle": "#111111",
+    "short": "#222222"
+   },
+   "jugadores": [
+    {
+     "id": "boh1",
+     "nombre": "R. Cabrera",
+     "dorsal": 1,
+     "posicion": "portero",
+     "stats": {
+      "vel": 58,
+      "pase": 58,
+      "tiro": 63,
+      "defensa": 59,
+      "arquero": 64
+     }
+    },
+    {
+     "id": "boh2",
+     "nombre": "A. Paz",
+     "dorsal": 2,
+     "posicion": "cierre",
+     "stats": {
+      "vel": 61,
+      "pase": 58,
+      "tiro": 61,
+      "defensa": 57,
+      "arquero": 20
+     }
+    },
+    {
+     "id": "boh3",
+     "nombre": "L. Duarte",
+     "dorsal": 3,
+     "posicion": "ala",
+     "stats": {
+      "vel": 60,
+      "pase": 63,
+      "tiro": 59,
+      "defensa": 56,
+      "arquero": 20
+     }
+    },
+    {
+     "id": "boh4",
+     "nombre": "N. Ríos",
+     "dorsal": 4,
+     "posicion": "ala",
+     "stats": {
+      "vel": 63,
+      "pase": 61,
+      "tiro": 56,
+      "defensa": 60,
+      "arquero": 20
+     }
+    },
+    {
+     "id": "boh5",
+     "nombre": "D. Rojas",
+     "dorsal": 5,
+     "posicion": "pivot",
+     "stats": {
+      "vel": 56,
+      "pase": 55,
+      "tiro": 62,
+      "defensa": 57,
+      "arquero": 20
+     }
+    }
+   ]
+  },
+  {
+   "id": "tal",
+   "nombre": "Talleres",
+   "escudo": {
+    "forma": "escudo",
+    "sigla": "TAL"
+   },
+   "rating": 62,
+   "camiseta": {
+    "principal": "#14213d",
+    "detalle": "#ffffff",
+    "short": "#14213d"
+   },
+   "arquero": {
+    "principal": "#ff4fa3",
+    "detalle": "#111111",
+    "short": "#222222"
+   },
+   "jugadores": [
+    {
+     "id": "tal1",
+     "nombre": "P. Rojas",
+     "dorsal": 1,
+     "posicion": "portero",
+     "stats": {
+      "vel": 58,
+      "pase": 66,
+      "tiro": 59,
+      "defensa": 59,
+      "arquero": 67
+     }
+    },
+    {
+     "id": "tal2",
+     "nombre": "A. Duarte",
+     "dorsal": 2,
+     "posicion": "cierre",
+     "stats": {
+      "vel": 60,
+      "pase": 58,
+      "tiro": 63,
+      "defensa": 59,
+      "arquero": 20
+     }
+    },
+    {
+     "id": "tal3",
+     "nombre": "A. Prieto",
+     "dorsal": 3,
+     "posicion": "ala",
+     "stats": {
+      "vel": 65,
+      "pase": 62,
+      "tiro": 62,
+      "defensa": 59,
+      "arquero": 20
+     }
+    },
+    {
+     "id": "tal4",
+     "nombre": "R. Duarte",
+     "dorsal": 4,
+     "posicion": "ala",
+     "stats": {
+      "vel": 66,
+      "pase": 61,
+      "tiro": 59,
+      "defensa": 66,
+      "arquero": 20
+     }
+    },
+    {
+     "id": "tal5",
+     "nombre": "T. Godoy",
+     "dorsal": 5,
+     "posicion": "pivot",
+     "stats": {
+      "vel": 66,
+      "pase": 58,
+      "tiro": 66,
+      "defensa": 63,
+      "arquero": 20
+     }
+    }
+   ]
+  },
+  {
+   "id": "yac",
+   "nombre": "Yacaré",
+   "escudo": {
+    "forma": "escudo",
+    "sigla": "YAC"
+   },
+   "rating": 60,
+   "camiseta": {
+    "principal": "#2d8a34",
+    "detalle": "#ffd400",
+    "short": "#14213d"
+   },
+   "arquero": {
+    "principal": "#ff4fa3",
+    "detalle": "#111111",
+    "short": "#222222"
+   },
+   "jugadores": [
+    {
+     "id": "yac1",
+     "nombre": "L. Rojas",
+     "dorsal": 1,
+     "posicion": "portero",
+     "stats": {
+      "vel": 57,
+      "pase": 59,
+      "tiro": 58,
+      "defensa": 59,
+      "arquero": 65
+     }
+    },
+    {
+     "id": "yac2",
+     "nombre": "M. Sosa",
+     "dorsal": 2,
+     "posicion": "cierre",
+     "stats": {
+      "vel": 60,
+      "pase": 61,
+      "tiro": 62,
+      "defensa": 61,
+      "arquero": 20
+     }
+    },
+    {
+     "id": "yac3",
+     "nombre": "J. Godoy",
+     "dorsal": 3,
+     "posicion": "ala",
+     "stats": {
+      "vel": 57,
+      "pase": 62,
+      "tiro": 64,
+      "defensa": 59,
+      "arquero": 20
+     }
+    },
+    {
+     "id": "yac4",
+     "nombre": "P. Rojas",
+     "dorsal": 4,
+     "posicion": "ala",
+     "stats": {
+      "vel": 62,
+      "pase": 64,
+      "tiro": 63,
+      "defensa": 58,
+      "arquero": 20
+     }
+    },
+    {
+     "id": "yac5",
+     "nombre": "R. Luna",
+     "dorsal": 5,
+     "posicion": "pivot",
+     "stats": {
+      "vel": 58,
+      "pase": 58,
+      "tiro": 57,
+      "defensa": 63,
+      "arquero": 20
+     }
+    }
+   ]
+  },
+  {
+   "id": "sfr",
+   "nombre": "San Francisco",
+   "escudo": {
+    "forma": "escudo",
+    "sigla": "SFR"
+   },
+   "rating": 58,
+   "camiseta": {
+    "principal": "#7a1f2b",
+    "detalle": "#ffffff",
+    "short": "#14213d"
+   },
+   "arquero": {
+    "principal": "#ff4fa3",
+    "detalle": "#111111",
+    "short": "#222222"
+   },
+   "jugadores": [
+    {
+     "id": "sfr1",
+     "nombre": "F. Ibarra",
+     "dorsal": 1,
+     "posicion": "portero",
+     "stats": {
+      "vel": 62,
+      "pase": 61,
+      "tiro": 56,
+      "defensa": 56,
+      "arquero": 63
+     }
+    },
+    {
+     "id": "sfr2",
+     "nombre": "T. Ríos",
+     "dorsal": 2,
+     "posicion": "cierre",
+     "stats": {
+      "vel": 56,
+      "pase": 62,
+      "tiro": 59,
+      "defensa": 57,
+      "arquero": 20
+     }
+    },
+    {
+     "id": "sfr3",
+     "nombre": "F. Acosta",
+     "dorsal": 3,
+     "posicion": "ala",
+     "stats": {
+      "vel": 58,
+      "pase": 60,
+      "tiro": 58,
+      "defensa": 57,
+      "arquero": 20
+     }
+    },
+    {
+     "id": "sfr4",
+     "nombre": "C. Quiroga",
+     "dorsal": 4,
+     "posicion": "ala",
+     "stats": {
+      "vel": 58,
+      "pase": 61,
+      "tiro": 60,
+      "defensa": 57,
+      "arquero": 20
+     }
+    },
+    {
+     "id": "sfr5",
+     "nombre": "J. Luna",
+     "dorsal": 5,
+     "posicion": "pivot",
+     "stats": {
+      "vel": 57,
+      "pase": 59,
+      "tiro": 61,
+      "defensa": 56,
+      "arquero": 20
+     }
+    }
+   ]
+  },
+  {
+   "id": "tar",
+   "nombre": "Tarucha FC",
+   "escudo": {
+    "forma": "escudo",
+    "sigla": "TAR"
+   },
+   "rating": 56,
+   "camiseta": {
+    "principal": "#ff6b00",
+    "detalle": "#111111",
+    "short": "#14213d"
+   },
+   "arquero": {
+    "principal": "#ff4fa3",
+    "detalle": "#111111",
+    "short": "#222222"
+   },
+   "jugadores": [
+    {
+     "id": "tar1",
+     "nombre": "L. Cabrera",
+     "dorsal": 1,
+     "posicion": "portero",
+     "stats": {
+      "vel": 55,
+      "pase": 59,
+      "tiro": 60,
+      "defensa": 52,
+      "arquero": 61
+     }
+    },
+    {
+     "id": "tar2",
+     "nombre": "D. Cabrera",
+     "dorsal": 2,
+     "posicion": "cierre",
+     "stats": {
+      "vel": 58,
+      "pase": 52,
+      "tiro": 59,
+      "defensa": 55,
+      "arquero": 20
+     }
+    },
+    {
+     "id": "tar3",
+     "nombre": "S. Medina",
+     "dorsal": 3,
+     "posicion": "ala",
+     "stats": {
+      "vel": 55,
+      "pase": 56,
+      "tiro": 55,
+      "defensa": 55,
+      "arquero": 20
+     }
+    },
+    {
+     "id": "tar4",
+     "nombre": "C. Benítez",
+     "dorsal": 4,
+     "posicion": "ala",
+     "stats": {
+      "vel": 54,
+      "pase": 54,
+      "tiro": 52,
+      "defensa": 56,
+      "arquero": 20
+     }
+    },
+    {
+     "id": "tar5",
+     "nombre": "R. Cabrera",
+     "dorsal": 5,
+     "posicion": "pivot",
+     "stats": {
+      "vel": 57,
+      "pase": 54,
+      "tiro": 58,
+      "defensa": 53,
+      "arquero": 20
+     }
+    }
+   ]
+  }
+ ]
+}

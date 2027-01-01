@@ -1,0 +1,76 @@
+{
+ "ligas": [
+  {
+   "id": "afa-a",
+   "nombre": "AFA Primera A",
+   "pais": "Argentina",
+   "region": "Buenos Aires",
+   "division": "Primera A",
+   "colorCancha": [
+    "#e8903a",
+    "#d97b2b"
+   ],
+   "idaYVuelta": true,
+   "equipos": [
+    "ind",
+    "bar",
+    "boc",
+    "ams"
+   ]
+  },
+  {
+   "id": "afa-b",
+   "nombre": "AFA Primera B",
+   "pais": "Argentina",
+   "region": "Buenos Aires",
+   "division": "Primera B",
+   "colorCancha": [
+    "#2f9e62",
+    "#288a55"
+   ],
+   "idaYVuelta": true,
+   "equipos": [
+    "fdo",
+    "vel",
+    "met",
+    "pac"
+   ]
+  },
+  {
+   "id": "laamba",
+   "nombre": "LAAMBA Elite I",
+   "pais": "Argentina",
+   "region": "Buenos Aires",
+   "division": "Elite I",
+   "colorCancha": [
+    "#2b6fb3",
+    "#2661a0"
+   ],
+   "idaYVuelta": true,
+   "equipos": [
+    "agr",
+    "may",
+    "nch",
+    "boh"
+   ]
+  },
+  {
+   "id": "laamba-p",
+   "nombre": "LAAMBA Posadas",
+   "pais": "Argentina",
+   "region": "Misiones",
+   "division": "Primera",
+   "colorCancha": [
+    "#b5523b",
+    "#a34833"
+   ],
+   "idaYVuelta": true,
+   "equipos": [
+    "tal",
+    "yac",
+    "sfr",
+    "tar"
+   ]
+  }
+ ]
+}
